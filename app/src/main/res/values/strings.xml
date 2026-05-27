@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JobRead</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Create Account</string>
+    <string name="error_empty_email">Email is required</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+
+    <!-- Job fields -->
+    <string name="company_hint">Company Name *</string>
+    <string name="role_hint">Role / Position *</string>
+    <string name="error_empty_company">Company name is required</string>
+    <string name="error_empty_role">Role is required</string>
+    <string name="error_future_date">Date applied cannot be in the future</string>
+
+    <!-- Status -->
+    <string name="status_applied">Applied</string>
+    <string name="status_interview">Interview Scheduled</string>
+    <string name="status_offer">Offer Received</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_accepted">Accepted</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_followup">Follow-up Reminders</string>
+    <string name="notification_title">JobRead Reminder</string>
+
+    <!-- Actions -->
+    <string name="delete">Delete</string>
+    <string name="archive">Archive</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="undo">Undo</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="no_jobs_found">No jobs found</string>
+    <string name="add_first_job">Tap + to add your first job application</string>
+
+    <!-- New features -->
+    <string name="kanban_board">Kanban Board</string>
+    <string name="analytics">Analytics</string>
+    <string name="offer_comparison">Offer Comparison</string>
+    <string name="achievements">Achievements &amp; XP</string>
+    <string name="interview_prep">Interview Prep Coach</string>
+    <string name="generate_cover_letter">Generate Cover Letter</string>
+    <string name="auto_fill_url">Auto-fill from URL</string>
+    <string name="interview_notes">Interview Notes</string>
+    <string name="record_interview">Record Interview</string>
+    <string name="best_offer">Best Offer</string>
+    <string name="health_score">Health Score</string>
+    <string name="xp_earned">XP Earned</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="notifications_enabled">Enable Notifications</string>
+    <string name="export_csv">Export to CSV</string>
+    <string name="import_csv">Import from CSV</string>
+</resources>

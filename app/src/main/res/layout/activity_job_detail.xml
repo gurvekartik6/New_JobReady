@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar" android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <!-- Header Card with logo -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_header"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp" app:cardElevation="4dp" app:cardCornerRadius="12dp"
+                android:transitionName="job_card_header">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:padding="20dp">
+
+                    <ImageView android:id="@+id/iv_company_logo"
+                        android:layout_width="56dp" android:layout_height="56dp"
+                        android:src="@drawable/ic_briefcase"
+                        android:layout_marginEnd="16dp" android:scaleType="centerCrop"/>
+
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:id="@+id/tv_company"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textSize="20sp" android:textStyle="bold"/>
+                        <TextView android:id="@+id/tv_role"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textSize="14sp" android:textColor="?attr/colorOnSurfaceVariant"
+                            android:layout_marginTop="4dp"/>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+                            <TextView android:id="@+id/tv_status"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:textSize="12sp" android:textStyle="bold"
+                                android:paddingHorizontal="10dp" android:paddingVertical="4dp"
+                                android:background="@drawable/status_badge_bg"/>
+                            <TextView android:id="@+id/tv_date_applied"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:textSize="12sp" android:textColor="?attr/colorOnSurfaceVariant"
+                                android:layout_marginStart="12dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Details Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp" app:cardElevation="2dp" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="SALARY RANGE" android:textSize="11sp" android:textColor="?attr/colorPrimary"
+                        android:textStyle="bold" android:letterSpacing="0.1"/>
+                    <TextView android:id="@+id/tv_salary_range" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="15sp"
+                        android:layout_marginTop="4dp" android:layout_marginBottom="14dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="CONTACT" android:textSize="11sp" android:textColor="?attr/colorPrimary"
+                        android:textStyle="bold" android:letterSpacing="0.1"/>
+                    <TextView android:id="@+id/tv_contact_person" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="15sp"
+                        android:layout_marginTop="4dp" android:layout_marginBottom="14dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="NOTES" android:textSize="11sp" android:textColor="?attr/colorPrimary"
+                        android:textStyle="bold" android:letterSpacing="0.1"/>
+                    <TextView android:id="@+id/tv_notes" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:textSize="14sp"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Cover Letter Card (hidden by default) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/card_cover_letter"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp" app:cardElevation="2dp" app:cardCornerRadius="12dp"
+                android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="✍️ COVER LETTER" android:textSize="11sp" android:textColor="#3F51B5"
+                        android:textStyle="bold" android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tv_cover_letter" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:textSize="13sp" android:lineSpacingExtra="4dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Action Buttons -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="8dp">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_edit" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Edit" android:layout_marginEnd="8dp"
+                    app:icon="@drawable/ic_edit"/>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_change_status" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Status"
+                    style="@style/Widget.Material3.Button.OutlinedButton" app:icon="@drawable/ic_update"/>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_interview_prep"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="🎓 Interview Prep Coach"
+                android:backgroundTint="#3F51B5"
+                android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_call_contact" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Call Contact"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                app:icon="@drawable/ic_phone" android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_email_contact" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Email Contact"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                app:icon="@drawable/ic_email" android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_add_calendar" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Add Interview to Calendar"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                app:icon="@drawable/ic_calendar" android:layout_marginBottom="8dp" android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_delete" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Delete Application"
+                android:backgroundTint="#F44336" app:icon="@drawable/ic_delete"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

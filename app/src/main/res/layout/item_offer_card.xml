@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp" app:cardCornerRadius="12dp" app:cardElevation="4dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/tv_offer_company"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="18sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tv_offer_role"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            </LinearLayout>
+            <ImageButton android:id="@+id/btn_delete_offer"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:src="@drawable/ic_delete" android:background="?attr/selectableItemBackgroundBorderless"
+                android:tint="?attr/colorError"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="?attr/colorOutline" android:layout_marginBottom="12dp"/>
+
+        <!-- Compensation rows -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Base Salary" android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <TextView android:id="@+id/tv_offer_base" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Bonus" android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <TextView android:id="@+id/tv_offer_bonus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Equity (4yr)" android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <TextView android:id="@+id/tv_offer_equity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="PTO" android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <TextView android:id="@+id/tv_offer_pto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Remote" android:textSize="13sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <TextView android:id="@+id/tv_offer_remote" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="13sp"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="?attr/colorOutline" android:layout_marginVertical="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Total Annual Comp" android:textStyle="bold" android:textSize="14sp"/>
+            <TextView android:id="@+id/tv_offer_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="14sp" android:textColor="?attr/colorPrimary"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="COL-Adjusted Comp" android:textSize="12sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+            <TextView android:id="@+id/tv_offer_adjusted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="#4CAF50"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
