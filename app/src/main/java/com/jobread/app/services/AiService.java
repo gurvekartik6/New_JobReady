@@ -26,7 +26,7 @@ public class AiService {
     private static final String MODEL = "openrouter/free";
 
     // Set your OpenRouter API key here (get one free at https://openrouter.ai/keys)
-    private static final String API_KEY = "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";
+    private static final String API_KEY = "";
 
     // Optional: your app's name and URL for OpenRouter usage tracking
     private static final String APP_NAME  = "JobReady";
